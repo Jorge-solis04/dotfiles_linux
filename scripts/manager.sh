@@ -11,12 +11,12 @@ NC='\033[0m'
 
 clear
 echo -e "${VERDE}========================================${NC}"
-echo -e "   🧱  PERSONAL DEV MANAGER (midev)  🧱"
+echo -e "     SCRIPT DE ENTORNO DE TRABAJO"
 echo -e "${VERDE}========================================${NC}"
-echo "1) 🐳 Backend (Docker Logs)"
-echo "2) 🎨 Frontend (pnpm + Edge)"
-echo "3) 🚀 TODO"
-echo "4) ❌ Salir"
+echo "1)  Backend (Docker Logs)"
+echo "2)  Frontend (pnpm + Edge)"
+echo "3)  TODO"
+echo "4)  Salir"
 echo "========================================"
 read -p "Opción: " opcion
 
